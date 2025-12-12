@@ -93,14 +93,6 @@ Adjust them depending on camera distance, lighting, and performance.
 ---
 
 ## License 
-```
+
 MIT License
 © 2025 Martin_Emad
-```
-
----
-
-If you want:
-- A **GitHub-styled README.md file** with badges and images,
-- A **shorter version**,
-- Or a **more advanced version with usage examples and screenshots**,
